@@ -161,3 +161,10 @@ _**Designated Router**_
 
 >> The network mask for a host route is always 0xffffffff, which indicates the presence of a single node.
 
+## Representation of non-broadcast networks
+
+* OSPF can run over non-broadcast networks in one of two modes: NBMA or Point-to-MultiPoint
+
+NBMA: 
+  - In NBMA mode, OSPF emulates operation over a broadcast network: 
+  - a Designated Router is elected for the NBMA network, and the Designated Router originates an LSA for the network. 
