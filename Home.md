@@ -91,10 +91,12 @@ _**Adjacency**_
             every pair of neighboring routers become adjacent.
 
 _**Link state advertisement**_(LSA)
+
             Unit of data describing the local state of a router or
             network. For a router, this includes the state of the
             router's interfaces and adjacencies.  
 
             Each link state advertisement is flooded throughout the routing domain. 
-            The collected link state advertisements of all routers and networks forms the protocol's link state database.
+            The collected link state advertisements of all routers and networks forms the protocol's 
+            link state database.
             
