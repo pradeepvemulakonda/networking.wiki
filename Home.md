@@ -174,3 +174,25 @@ Point-to-MultiPoint mode:
   - OSPF treats all router-to-router connections over the non-broadcast network as if they were point-to-point links.
   - No Designated Router is elected for the network, nor is there an LSA generated for the network. 
     In fact, a vertex for the Point-to-MultiPoint network does not appear in the graph of the link-state database.
+
+
+
+                                                  **FROM**
+                +---+      +---+
+                |RT3|      |RT4|              |RT3|RT4|RT5|RT6|
+                +---+      +---+        *  --------------------
+                I3|    N2    |I4        *  RT3|   | X | X | X |
+            +----------------------+    T  RT4| X |   |   | X |
+                I5|          |I6        O  RT5| X |   |   | X |
+                +---+      +---+        *  RT6| X | X | X |   |
+                |RT5|      |RT6|        *   I3| X |   |   |   |
+                +---+      +---+            I4|   | X |   |   |
+                                            I5|   |   | X |   |
+                                            I6|   |   |   | X |
+
+
+
+                    Figure 1b: Network map components
+                       Point-to-MultiPoint networks
+
+
