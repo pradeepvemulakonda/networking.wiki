@@ -168,3 +168,4 @@ _**Designated Router**_
 NBMA: 
   - In NBMA mode, OSPF emulates operation over a broadcast network: 
   - a Designated Router is elected for the NBMA network, and the Designated Router originates an LSA for the network. 
+  - it requires all routers attached to the NBMA network to be able to communicate directly.
