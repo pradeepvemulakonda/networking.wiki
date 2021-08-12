@@ -30,3 +30,41 @@
 * Each external route can also be tagged by the advertising router, enabling the passing of additional
   information between routers on the boundary of the Autonomous System.
   
+### Definitions
+
+Autonomous System
+            A group of routers exchanging routing information via a
+            common routing protocol.  Abbreviated as AS.
+
+Router ID
+            A 32-bit number assigned to each router running the OSPF
+            protocol.  This number uniquely identifies the router within
+            an Autonomous System.
+
+Point-to-point networks
+            A network that joins a single pair of routers.  A 56Kb
+            serial line is an example of a point-to-point network.
+
+Broadcast networks
+            Networks supporting many (more than two) attached routers,
+            together with the capability to address a single physical
+            message to all of the attached routers (broadcast).
+            Neighboring routers are discovered dynamically on these nets
+            using OSPF's Hello Protocol. An ethernet is
+            an example of a broadcast network.
+
+Non-broadcast networks
+            Networks supporting many (more than two) routers, but having
+            no broadcast capability.  Neighboring routers are maintained
+            on these nets using OSPF's Hello Protocol. On non-broadcast networks, OSPF protocol packets
+            that are normally multicast need to be sent to each
+            neighboring router, in turn.
+
+NON Broadcast Modes: OSPF runs in one of two modes over non-broadcast networks.
+            The first mode, called non-broadcast multi-access or NBMA,
+            simulates the operation of OSPF on a broadcast network. The
+            second mode, called Point-to-MultiPoint, treats the non-
+            broadcast network as a collection of point-to-point links.
+            Non-broadcast networks are referred to as NBMA networks or
+            Point-to-MultiPoint networks, depending on OSPF's mode of
+            operation over the network.
