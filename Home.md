@@ -99,4 +99,16 @@ _**Link state advertisement**_(LSA)
             Each link state advertisement is flooded throughout the routing domain. 
             The collected link state advertisements of all routers and networks forms the protocol's 
             link state database.
+
+_**Hello Protocol**_
+
+            The part of the OSPF protocol used to establish and maintain
+            neighbor relationships.  On broadcast networks the Hello
+            Protocol can also dynamically discover neighboring routers.
+
+_**Designated Router**_
+
+            Each broadcast and NBMA network that has at least two
+            attached routers has a Designated Router.
+            The Designated Router is elected by the Hello Protocol.
             
