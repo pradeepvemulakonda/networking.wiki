@@ -32,20 +32,24 @@
   
 ### Definitions
 
-Autonomous System
+_**Autonomous System**_
+
             A group of routers exchanging routing information via a
             common routing protocol.  Abbreviated as AS.
 
-Router ID
+_**Router ID**_
+
             A 32-bit number assigned to each router running the OSPF
             protocol.  This number uniquely identifies the router within
             an Autonomous System.
 
-Point-to-point networks
+_**Point-to-point networks**_
+
             A network that joins a single pair of routers.  A 56Kb
             serial line is an example of a point-to-point network.
 
-Broadcast networks
+_**Broadcast networks**_
+
             Networks supporting many (more than two) attached routers,
             together with the capability to address a single physical
             message to all of the attached routers (broadcast).
@@ -53,14 +57,16 @@ Broadcast networks
             using OSPF's Hello Protocol. An ethernet is
             an example of a broadcast network.
 
-Non-broadcast networks
+_**Non-broadcast networks**_
+
             Networks supporting many (more than two) routers, but having
             no broadcast capability.  Neighboring routers are maintained
             on these nets using OSPF's Hello Protocol. On non-broadcast networks, OSPF protocol packets
             that are normally multicast need to be sent to each
             neighboring router, in turn.
 
-NON Broadcast Modes: OSPF runs in one of two modes over non-broadcast networks.
+_**NON Broadcast Modes:**_ 
+            OSPF runs in one of two modes over non-broadcast networks.
             The first mode, called non-broadcast multi-access or NBMA,
             simulates the operation of OSPF on a broadcast network. The
             second mode, called Point-to-MultiPoint, treats the non-
