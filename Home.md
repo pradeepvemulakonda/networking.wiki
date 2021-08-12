@@ -159,3 +159,5 @@ _**Designated Router**_
 
                           Broadcast or NBMA networks
 
+>> The network mask for a host route is always 0xffffffff, which indicates the presence of a single node.
+
