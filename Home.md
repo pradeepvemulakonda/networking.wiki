@@ -66,6 +66,7 @@ _**Non-broadcast networks**_
             neighboring router, in turn.
 
 _**NON Broadcast Modes:**_ 
+
             OSPF runs in one of two modes over non-broadcast networks.
             The first mode, called non-broadcast multi-access or NBMA,
             simulates the operation of OSPF on a broadcast network. The
@@ -74,3 +75,7 @@ _**NON Broadcast Modes:**_
             Non-broadcast networks are referred to as NBMA networks or
             Point-to-MultiPoint networks, depending on OSPF's mode of
             operation over the network.
+
+_**Interface**_ 
+
+            An interface is sometimes also referred to as a link.
