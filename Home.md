@@ -1,4 +1,4 @@
-OSPF 
+# Introduction
 
 * OSPF is a link-state routing protocol.
 * each router maintains a database describing the Autonomous System's topology.  This
