@@ -111,4 +111,51 @@ _**Designated Router**_
             Each broadcast and NBMA network that has at least two
             attached routers has a Designated Router.
             The Designated Router is elected by the Hello Protocol.
-            
+         
+
+## OSPD: Routers and Network   
+
+*  A transit network is represented by a graph vertex having both incoming and outgoing edges. 
+   A stub network's vertex has only incoming edges.
+
+***
+
+                                                  **FROM**
+
+                                           *      |RT1|RT2|
+                +---+Ia    +---+           *   ------------
+                |RT1|------|RT2|           T   RT1|   | X |
+                +---+    Ib+---+           O   RT2| X |   |
+                                           *    Ia|   | X |
+                                           *    Ib| X |   |
+
+                     Physical point-to-point networks
+
+***
+
+                                       **FROM**
+                      +---+                *
+                      |RT7|                *      |RT7| N3|
+                      +---+                T   ------------
+                        |                  O   RT7|   |   |
+            +----------------------+       *    N3| X |   |
+                       N3                  *
+
+                              Stub networks
+
+***
+
+
+                                                  **FROM**
+                +---+      +---+
+                |RT3|      |RT4|              |RT3|RT4|RT5|RT6|N2 |
+                +---+      +---+        *  ------------------------
+                  |    N2    |          *  RT3|   |   |   |   | X |
+            +----------------------+    T  RT4|   |   |   |   | X |
+                  |          |          O  RT5|   |   |   |   | X |
+                +---+      +---+        *  RT6|   |   |   |   | X |
+                |RT5|      |RT6|        *   N2| X | X | X | X |   |
+                +---+      +---+
+
+                          Broadcast or NBMA networks
+
