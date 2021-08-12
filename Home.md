@@ -79,3 +79,22 @@ _**NON Broadcast Modes:**_
 _**Interface**_ 
 
             An interface is sometimes also referred to as a link.
+
+_**Neighboring routers**_
+            
+            Two routers that have interfaces to a common network.
+
+_**Adjacency**_
+
+            A relationship formed between selected neighboring routers
+            for the purpose of exchanging routing information.  Not
+            every pair of neighboring routers become adjacent.
+
+_**Link state advertisement**_(LSA)
+            Unit of data describing the local state of a router or
+            network. For a router, this includes the state of the
+            router's interfaces and adjacencies.  
+
+            Each link state advertisement is flooded throughout the routing domain. 
+            The collected link state advertisements of all routers and networks forms the protocol's link state database.
+            
