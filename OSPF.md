@@ -76,3 +76,11 @@
                         3         Summary-LSAs (IP network)
                         4         Summary-LSAs (ASBR)
                         5         AS-external-LSAs
+
+
+## Routing Table
+
+- There is a single routing table in each router.
+- Several routing table entries may match the destination address. In this case, the "best match" is the routing table entry that
+  provides the most specific (longest) match.
+- 
