@@ -10,3 +10,4 @@
 | Network type    | Flat, no concept of areas                   | Supports, areas                         |
 | External routes | Yes, but adds to Routing table              | Yes, stores separately                  |
 
+- Routers connected by point-to-point networks, Point-to-MultiPoint networks, and virtual links always become adjacent. 
