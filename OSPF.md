@@ -11,3 +11,6 @@
 | External routes | Yes, but adds to Routing table              | Yes, stores separately                  |
 
 - Routers connected by point-to-point networks, Point-to-MultiPoint networks, and virtual links always become adjacent. 
+- On broadcast and NBMA networks, all routers become adjacent to both the Designated Router and the Backup Designated
+  Router.
+
