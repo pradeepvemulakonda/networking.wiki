@@ -14,3 +14,19 @@
 - On broadcast and NBMA networks, all routers become adjacent to both the Designated Router and the Backup Designated
   Router.
 
+  An adjacency should be established with a bidirectional neighbor
+        when at least one of the following conditions holds:
+
+        o   The underlying network type is point-to-point
+
+        o   The underlying network type is Point-to-MultiPoint
+
+        o   The underlying network type is virtual link
+
+        o   The router itself is the Designated Router
+
+        o   The router itself is the Backup Designated Router
+
+        o   The neighboring router is the Designated Router
+
+        o   The neighboring router is the Backup Designated Router
