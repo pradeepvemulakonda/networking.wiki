@@ -67,3 +67,12 @@
                                  LS Update
                        <------------------------------
              Full
+
+
+                        LS Type   Description
+                        ___________________________________
+                        1         Router-LSAs
+                        2         Network-LSAs
+                        3         Summary-LSAs (IP network)
+                        4         Summary-LSAs (ASBR)
+                        5         AS-external-LSAs
