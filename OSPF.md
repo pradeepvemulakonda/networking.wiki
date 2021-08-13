@@ -30,3 +30,40 @@
         o   The neighboring router is the Designated Router
 
         o   The neighboring router is the Backup Designated Router
+
+
+            +---+                                         +---+
+            |RT1|                                         |RT2|
+            +---+                                         +---+
+
+            Down                                          Down
+                            Hello(DR=0,seen=0)
+                       ------------------------------>
+                         Hello (DR=RT2,seen=RT1,...)      Init
+                       <------------------------------
+            ExStart        D-D (Seq=x,I,M,Master)
+                       ------------------------------>
+                           D-D (Seq=y,I,M,Master)         ExStart
+                       <------------------------------
+            Exchange       D-D (Seq=y,M,Slave)
+                       ------------------------------>
+                           D-D (Seq=y+1,M,Master)         Exchange
+                       <------------------------------
+                           D-D (Seq=y+1,M,Slave)
+                       ------------------------------>
+                                     ...
+                                     ...
+                                     ...
+                           D-D (Seq=y+n, Master)
+                       <------------------------------
+                           D-D (Seq=y+n, Slave)
+             Loading   ------------------------------>
+                                 LS Request                Full
+                       ------------------------------>
+                                 LS Update
+                       <------------------------------
+                                 LS Request
+                       ------------------------------>
+                                 LS Update
+                       <------------------------------
+             Full
