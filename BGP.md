@@ -26,6 +26,13 @@ EBGP: Between AS's
 
 ![g017005](https://user-images.githubusercontent.com/9028357/153530589-b2288f56-c5cb-45b2-ab26-b0d116210050.gif)
 
+A BGP system shares network reachability information with adjacent BGP systems, which are referred to as neighbors or peers.
+
+BGP systems are arranged into groups.
+
+IBGP: All peers in a group are called ~internal peers~ and are in the same AS. 
+
+
 ## BGP Peering:
 
 - BGP does not use broadcast or multicast to “discover” other BGP neighbors.
