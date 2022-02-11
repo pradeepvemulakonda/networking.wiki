@@ -1,3 +1,21 @@
+BGP is an exterior gateway protocol (EGP) that is used to exchange routing information among routers in different autonomous systems (ASs). 
+
+BGP uses network reachability information to construct a graph of AS connectivity, which enables BGP to remove routing loops and enforce policy decisions at the AS level.
+
+Multiprotocol BGP (MBGP) extensions enable BGP to support IP version 6 (IPv6). MBGP defines the attributes MP_REACH_NLRI and MP_UNREACH_NLRI, which are used to carry IPv6 reachability information. Network layer reachability information (NLRI) update messages carry IPv6 address prefixes of feasible routes.
+
+BGP allows for policy-based routing.You can use routing policies to choose among multiple paths to a destination and to control the redistribution of routing information.
+
+BGP uses TCP as its transport protocol, using port 179 for establishing connections.
+
+Running over a reliable transport protocol eliminates the need for BGP to implement update fragmentation, retransmission, acknowledgment, and sequencing.
+
+Autonomous Systems
+An autonomous system (AS) is a set of routers that are under a single technical administration and normally use a single interior gateway protocol and a common set of metrics to propagate routing information within the set of routers. To other ASs, an AS appears to have a single, coherent interior routing plan and presents a consistent picture of what destinations are reachable through it.
+
+
+
+
 ## BGP Peering:
 
 - BGP does not use broadcast or multicast to “discover” other BGP neighbors.
