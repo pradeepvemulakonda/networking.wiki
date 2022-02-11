@@ -13,7 +13,10 @@ Running over a reliable transport protocol eliminates the need for BGP to implem
 Autonomous Systems
 An autonomous system (AS) is a set of routers that are under a single technical administration and normally use a single interior gateway protocol and a common set of metrics to propagate routing information within the set of routers. To other ASs, an AS appears to have a single, coherent interior routing plan and presents a consistent picture of what destinations are reachable through it.
 
+The routing information that BGP systems exchange includes the complete route to each destination, as well as additional information about the route. 
 
+AS Path: Route to each destination(contains the path in terms of AS numbers)
+Attributes: Also called Path attributes, specify the attributes that provide additional route information.
 
 
 ## BGP Peering:
