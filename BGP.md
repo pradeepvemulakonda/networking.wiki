@@ -30,7 +30,8 @@ A BGP system shares network reachability information with adjacent BGP systems, 
 
 BGP systems are arranged into groups.
 
-IBGP: All peers in a group are called ~internal peers~ and are in the same AS. 
+IBGP: All peers in a group are called *internal peers* and are in the same AS. 
+
 
 
 ## BGP Peering:
