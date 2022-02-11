@@ -18,6 +18,12 @@ The routing information that BGP systems exchange includes the complete route to
 AS Path: Route to each destination(contains the path in terms of AS numbers)
 Attributes: Also called Path attributes, specify the attributes that provide additional route information.
 
+BGP supports two types of exchanges of routing information
+
+IBGP: Within an AS
+
+EBGP: Between AS's
+
 ![g017005](https://user-images.githubusercontent.com/9028357/153530589-b2288f56-c5cb-45b2-ab26-b0d116210050.gif)
 
 ## BGP Peering:
